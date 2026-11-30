@@ -1,0 +1,45 @@
+{
+  "site": {
+    "name": "M97",
+    "tagline": "Small, private apps for your phone. No account, no ads.",
+    "footer": "M97 · apps for Android"
+  },
+  "apps": [
+    {
+      "id": "m-browser-97",
+      "name": "M Browser 97",
+      "version": "1.0.0",
+      "size": "98 MB",
+      "updated": "2026-11-30",
+      "requires": "Android 8.0 or newer",
+      "package": "com.m97.browser",
+      "price": "Free",
+      "icon": "assets/logo.png",
+      "description": "A quiet browser for Android. Tabs sorted by date and grouped when you want them, downloads in one list, passwords and bookmarks kept in folders on your phone instead of on a server. Four dark themes, built-in translation, and an app folder you can open like any other folder.",
+      "changelog": [
+        "First public build.",
+        "Home with shortcut bubbles and trending chips.",
+        "Tabs, groups, downloads, bookmarks and the app folder.",
+        "Translation, four themes and the full settings list."
+      ],
+      "apk": "https://github.com/M97-project/m97-project.github.io/releases/latest/download/m-browser-97.apk",
+      "comingSoon": false,
+      "short": "Quiet browser for Android. Tabs by date, downloads in one list, nothing kept on a server."
+    },
+    {
+      "id": "next-app",
+      "name": "Next app",
+      "version": "",
+      "size": "",
+      "updated": "",
+      "requires": "",
+      "package": "",
+      "price": "",
+      "icon": "",
+      "description": "",
+      "changelog": [],
+      "apk": "",
+      "comingSoon": true
+    }
+  ]
+}
