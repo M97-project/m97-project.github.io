@@ -189,9 +189,12 @@
     }
   }
 
+  /* The page ships with a static card for each app, so a failed fetch leaves
+     something usable on screen instead of an empty page. */
   function fail(msg) {
     var list = document.getElementById('apps');
-    if (list) list.innerHTML = '<div class="card glass"><div class="txt"><div class="nm">' + esc(t('loadfail')) + '</div>' +
+    if (!list || list.querySelector('.card')) return;
+    list.innerHTML = '<div class="card glass"><div class="txt"><div class="nm">' + esc(t('loadfail')) + '</div>' +
       '<div class="mt">' + esc(msg) + '</div></div></div>';
   }
 
@@ -259,8 +262,8 @@
   }, true);
 
   document.addEventListener('DOMContentLoaded', function () {
-    initTheme();
-    initLang();
-    load(draw);
+    try { initTheme(); } catch (e) { /* keep the default theme */ }
+    try { initLang(); } catch (e) { /* keep the static page as written */ }
+    try { load(draw); } catch (e) { /* the static fallback stays on screen */ }
   });
 })();
