@@ -2,7 +2,9 @@
   "site": {
     "name": "M97",
     "tagline": "Small, private apps for your phone. No account, no ads.",
-    "footer": "M97 · apps for Android"
+    "footer": "M97 · apps for Android",
+    "tagline_ar": "تطبيقات صغيرة وخاصة على موبايلك. من غير حساب ومن غير إعلانات.",
+    "footer_ar": "M97 · تطبيقات لأندرويد"
   },
   "apps": [
     {
@@ -24,7 +26,17 @@
       ],
       "apk": "https://github.com/M97-project/m97-project.github.io/releases/download/v0.5.1/m-browser-97.apk",
       "comingSoon": false,
-      "short": "Quiet browser for Android. Tabs by date, downloads in one list, nothing kept on a server."
+      "short": "Quiet browser for Android. Tabs by date, downloads in one list, nothing kept on a server.",
+      "short_ar": "متصفح هادي لأندرويد. تابات مرتبة بالتاريخ، والتحميلات في لستة واحدة، ومفيش حاجة متخزنة على سيرفر.",
+      "description_ar": "متصفح هادي لأندرويد. التابات مرتبة بالتاريخ وبتتجمّع في مجموعات وقت ما تحب، والتحميلات كلها في لستة واحدة، والباسوردات والبوكماركس في فولدرات على موبايلك مش على سيرفر. أربع ثيمات غامقة، وترجمة مدمجة، وفولدر تطبيقات بتفتحه زي أي فولدر.",
+      "changelog_ar": [
+        "أول نسخة متاحة.",
+        "الصفحة الرئيسية بفقاعات الشورتكات وشرائح الترند.",
+        "التابات والمجموعات والتحميلات والبوكماركس وفولدر التطبيقات.",
+        "الترجمة والأربع ثيمات وقائمة الإعدادات كاملة."
+      ],
+      "requires_ar": "أندرويد 8.0 أو أحدث",
+      "price_ar": "مجاني"
     },
     {
       "id": "next-app",

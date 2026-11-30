@@ -55,3 +55,18 @@ that serves a direct file link.
 Four themes: purple (default), burgundy, black, navy. The choice is saved in
 the browser. Add `?theme=navy` to the URL to test one, `?view=list` for the
 list layout.
+
+## Languages (English / Arabic)
+
+The header has a small AR | EN capsule next to the theme dots. Arabic flips the
+whole page to RTL and switches the font to IBM Plex Sans Arabic (loaded from
+Google Fonts, with a system Arabic fallback). The first visit follows the
+browser's language; the choice is saved in localStorage as `m97-lang`, and
+`?lang=ar` or `?lang=en` forces one. Numbers stay in Western digits.
+
+Interface text (buttons, section labels, "Coming soon", the count) lives in the
+`T` dictionary at the top of `assets/site.js`. Anything about an app comes from
+`apps.json`: add `name_ar`, `short_ar`, `description_ar`, `changelog_ar`,
+`requires_ar` or `price_ar` next to the English field, and Arabic readers see
+that instead. A missing `_ar` field falls back to the English one, so a new app
+can ship before its Arabic copy is written.
