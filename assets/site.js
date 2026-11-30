@@ -113,7 +113,7 @@
   function meta(app) {
     var bits = [];
     if (app.version) bits.push('<b>v' + esc(app.version) + '</b>');
-    if (app.size) bits.push(esc(app.size));
+    if (app.size) bits.push('<bdi>' + esc(app.size) + '</bdi>');
     return bits.join(' &middot; ');
   }
 
@@ -228,7 +228,7 @@
       '<div class="apphead">' +
         '<span class="iconwrap sq"><span class="halo"></span><img src="' + esc(app.icon || 'assets/logo.png') + '" alt=""></span>' +
         '<h1>' + esc(pick(app, 'name')) + '</h1>' +
-        '<div class="mt">' + esc(t('version')) + ' ' + esc(app.version) + ' &middot; ' + esc(app.size) + ' &middot; ' + esc(pick(app, 'requires')) + '</div>' +
+        '<div class="mt">' + esc(t('version')) + ' <bdi>' + esc(app.version) + '</bdi> &middot; <bdi>' + esc(app.size) + '</bdi> &middot; ' + esc(pick(app, 'requires')) + '</div>' +
         '<a class="btn wide" href="' + esc(app.apk) + '" download>' + ICON.download + esc(t('download')) + '</a>' +
         '<div class="free">' + esc(t('free')) + '</div>' +
       '</div>' +
@@ -236,7 +236,7 @@
       '<p class="p">' + esc(pick(app, 'description')) + '</p>' +
       '<div class="lbrow section-title"><span class="lb">' + esc(t('details')) + '</span><span class="ln"></span></div>' +
       '<div class="cardtable glass">' + details.map(function (r) {
-        return '<div class="row2"><span class="k">' + esc(r[0]) + '</span><span class="v">' + esc(r[1]) + '</span></div>';
+        return '<div class="row2"><span class="k">' + esc(r[0]) + '</span><span class="v"><bdi>' + esc(r[1]) + '</bdi></span></div>';
       }).join('') + '</div>' +
       '<div class="lbrow section-title"><span class="lb">' + esc(t('whatsnew')) + '</span><span class="ln"></span>' +
         '<span class="lb">' + esc(app.version) + '</span></div>' +
