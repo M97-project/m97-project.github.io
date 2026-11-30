@@ -14,7 +14,7 @@
       "requires": "Android 8.0 or newer",
       "package": "com.m97.browser",
       "price": "Free",
-      "icon": "assets/logo.png",
+      "icon": "assets/icon-m-browser-97.png",
       "description": "A quiet browser for Android. Tabs sorted by date and grouped when you want them, downloads in one list, passwords and bookmarks kept in folders on your phone instead of on a server. Four dark themes, built-in translation, and an app folder you can open like any other folder.",
       "changelog": [
         "First public build.",

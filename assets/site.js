@@ -56,7 +56,7 @@
 
   function thumb(app) {
     if (app.comingSoon || !app.icon) return '<div class="thumb soon">' + ICON.box + '</div>';
-    return '<div class="thumb"><span class="halo"></span><img src="' + esc(app.icon) + '" alt=""></div>';
+    return '<div class="thumb sq"><span class="halo"></span><img src="' + esc(app.icon) + '" alt=""></div>';
   }
 
   function card(app) {
@@ -156,7 +156,7 @@
 
     root.innerHTML =
       '<div class="apphead">' +
-        '<span class="iconwrap"><span class="halo"></span><img src="' + esc(app.icon || 'assets/logo.png') + '" alt=""></span>' +
+        '<span class="iconwrap sq"><span class="halo"></span><img src="' + esc(app.icon || 'assets/logo.png') + '" alt=""></span>' +
         '<h1>' + esc(app.name) + '</h1>' +
         '<div class="mt">Version ' + esc(app.version) + ' &middot; ' + esc(app.size) + ' &middot; ' + esc(app.requires) + '</div>' +
         '<a class="btn wide" href="' + esc(app.apk) + '" download>' + ICON.download + 'Download APK</a>' +
@@ -175,6 +175,14 @@
       }).join('') + '</div>' +
       '<a class="btn ghost wide" style="margin-top:16px" href="index.html#install">How to install</a>';
   }
+
+  // A missing icon file falls back to the plain glyph instead of a broken image.
+  document.addEventListener('error', function (e) {
+    var t = e.target;
+    if (t && t.tagName === 'IMG' && t.parentNode && t.parentNode.className.indexOf('thumb') === 0) {
+      t.style.display = 'none';
+    }
+  }, true);
 
   document.addEventListener('DOMContentLoaded', function () {
     initTheme();

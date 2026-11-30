@@ -7,8 +7,9 @@ Static site. No build step, no framework, no server code.
     apps.json       the only file you edit to publish a release
     assets/style.css
     assets/site.js
-    assets/logo.png     transparent logo
+    assets/logo.png     hexagon logo (header, homepage hero, favicon)
     assets/favicon.png
+    assets/icon-m-browser-97.png   M Browser 97 app icon (card, list row, app page)
 
 ## Publish a new version
 
@@ -27,7 +28,7 @@ Every field the site shows comes from `apps.json`:
     requires    "Android 8.0 or newer"
     package     "com.m97.browser"
     price       "Free"
-    icon        path to the icon image
+    icon        path to the app icon (a square PNG, rounded corners transparent)
     short       one or two lines, used in List view
     description full paragraph, used on the app page
     changelog   array of lines, newest first
