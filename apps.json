@@ -1,9 +1,9 @@
 {
   "site": {
     "name": "M97",
-    "tagline": "Small, private apps for your phone. No account, no ads.",
+    "tagline": "Small, private apps for your phone. M97 project's first app, M Browser 97, is free: no account, no ads.",
     "footer": "M97 · apps for Android",
-    "tagline_ar": "تطبيقات صغيرة وخاصة على موبايلك. من غير حساب ومن غير إعلانات.",
+    "tagline_ar": "تطبيقات صغيرة وخاصة على موبايلك. أول تطبيق من M97 project هو M Browser 97، مجاني: من غير حساب ومن غير إعلانات.",
     "footer_ar": "M97 · تطبيقات لأندرويد"
   },
   "apps": [

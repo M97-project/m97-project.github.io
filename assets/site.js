@@ -14,7 +14,7 @@
       loadfail: 'Could not load the app list', gone: 'This app is not on the site any more.',
       seeall: 'See all apps', count1: 'app', countN: 'apps',
       tagline: 'Small, private apps for your phone. No account, no ads.',
-      footer: 'M97 · apps for Android', title: 'M97 - apps'
+      footer: 'M97 · apps for Android', title: 'M97 project - M Browser 97 for Android'
     },
     ar: {
       hero: 'تطبيقات M97', cards: 'كروت', list: 'لستة', get: 'تحميل', download: 'تحميل APK',
@@ -25,7 +25,7 @@
       loadfail: 'مش قادرين نحمّل قائمة التطبيقات', gone: 'التطبيق ده مش موجود على الموقع خلاص.',
       seeall: 'شوف كل التطبيقات', count1: 'تطبيق', countN: 'تطبيقات',
       tagline: 'تطبيقات صغيرة وخاصة على موبايلك. من غير حساب ومن غير إعلانات.',
-      footer: 'M97 · تطبيقات لأندرويد', title: 'M97 - تطبيقات'
+      footer: 'M97 · تطبيقات لأندرويد', title: 'M97 project - متصفح M Browser 97 لأندرويد'
     }
   };
 
@@ -119,7 +119,7 @@
 
   function thumb(app) {
     if (app.comingSoon || !app.icon) return '<div class="thumb soon">' + ICON.box + '</div>';
-    return '<div class="thumb sq"><span class="halo"></span><img src="' + esc(app.icon) + '" alt=""></div>';
+    return '<div class="thumb sq"><span class="halo"></span><img src="' + esc(app.icon) + '" alt="' + esc(pick(app, 'name')) + ' app icon"></div>';
   }
 
   function card(app) {
@@ -216,7 +216,7 @@
         '<a href="index.html" style="color:var(--ac2)">' + esc(t('seeall')) + '</a>.</div>';
       return;
     }
-    document.title = pick(app, 'name') + ' - M97';
+    document.title = pick(app, 'name') + ' - free APK download | M97 project';
     var details = [
       [t('version'), app.version ? app.version + ' (' + t('beta') + ')' : ''],
       [t('updated'), app.updated],
@@ -229,7 +229,7 @@
 
     root.innerHTML =
       '<div class="apphead">' +
-        '<span class="iconwrap sq"><span class="halo"></span><img src="' + esc(app.icon || 'assets/logo.png') + '" alt=""></span>' +
+        '<span class="iconwrap sq"><span class="halo"></span><img src="' + esc(app.icon || 'assets/logo.png') + '" alt="' + esc(pick(app, 'name')) + ' app icon"></span>' +
         '<h1>' + esc(pick(app, 'name')) + '</h1>' +
         '<div class="mt">' + esc(t('version')) + ' <bdi>' + esc(app.version) + '</bdi> &middot; <bdi>' + esc(app.size) + '</bdi> &middot; ' + esc(pick(app, 'requires')) + '</div>' +
         '<a class="btn wide" href="' + esc(app.apk) + '" download>' + ICON.download + esc(t('download')) + '</a>' +

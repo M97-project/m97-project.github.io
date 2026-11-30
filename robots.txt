@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://m97-project.github.io/sitemap.xml
