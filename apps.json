@@ -10,7 +10,7 @@
     {
       "id": "m-browser-97",
       "name": "M Browser 97",
-      "version": "0.5.4",
+      "version": "0.5.5",
       "size": "99 MB",
       "updated": "2026-11-30",
       "requires": "Android 8.0 or newer",
@@ -24,7 +24,7 @@
         "Tabs, groups, downloads, bookmarks and the app folder.",
         "Translation, four themes and the full settings list."
       ],
-      "apk": "https://github.com/M97-project/m97-project.github.io/releases/download/v0.5.4/m-browser-97.apk",
+      "apk": "https://github.com/M97-project/m97-project.github.io/releases/download/v0.5.5/m-browser-97.apk",
       "comingSoon": false,
       "short": "Quiet browser for Android. Tabs by date, downloads in one list, nothing kept on a server.",
       "short_ar": "متصفح هادي لأندرويد. تابات مرتبة بالتاريخ، والتحميلات في لستة واحدة، ومفيش حاجة متخزنة على سيرفر.",
