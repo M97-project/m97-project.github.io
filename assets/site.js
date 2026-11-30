@@ -172,8 +172,7 @@
         '<span class="lb">' + esc(app.version) + '</span></div>' +
       '<div class="news glass">' + (app.changelog || []).map(function (t) {
         return '<div class="it">' + ICON.check + '<p>' + esc(t) + '</p></div>';
-      }).join('') + '</div>' +
-      '<a class="btn ghost wide" style="margin-top:16px" href="index.html#install">How to install</a>';
+      }).join('') + '</div>';
   }
 
   // A missing icon file falls back to the plain glyph instead of a broken image.
