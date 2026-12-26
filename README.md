@@ -9,7 +9,7 @@ Static site. No build step, no framework, no server code.
     assets/site.js
     assets/logo.png     hexagon logo (header, homepage hero, favicon)
     assets/favicon.png
-    assets/icon-m-browser-97.png   M Browser 97 app icon (card, list row, app page)
+    assets/icon-m-browser-97.png   app icon used by the card, list row and app page
 
 ## Publish a new version
 
@@ -26,7 +26,7 @@ Every field the site shows comes from `apps.json`:
     size        "98 MB"
     updated     "2026-11-30"
     requires    "Android 8.0 or newer"
-    package     "com.m97.browser"
+    package     "com.example.app"
     price       "Free"
     icon        path to the app icon (a square PNG, rounded corners transparent)
     short       one or two lines, used in List view
@@ -35,7 +35,7 @@ Every field the site shows comes from `apps.json`:
     apk         direct download URL
     comingSoon  true hides the download button and greys the row
 
-To add a second app, copy the M Browser 97 object and change the values.
+To add a second app, copy the example object and change the values.
 Delete the `comingSoon` object when you no longer want the grey placeholder.
 
 ## Put it online for free

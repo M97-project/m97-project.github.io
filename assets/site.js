@@ -14,7 +14,7 @@
       loadfail: 'Could not load the app list', gone: 'This app is not on the site any more.',
       seeall: 'See all apps', count1: 'app', countN: 'apps',
       tagline: 'Small, private apps for your phone. No account, no ads.',
-      footer: 'M97 · apps for Android', title: 'M97 project - M Browser 97 for Android'
+      footer: 'M97 · apps for Android', title: 'M97 project - apps for Android'
     },
     ar: {
       hero: 'تطبيقات M97', cards: 'كروت', list: 'لستة', get: 'تحميل', download: 'تحميل APK',
@@ -25,7 +25,7 @@
       loadfail: 'مش قادرين نحمّل قائمة التطبيقات', gone: 'التطبيق ده مش موجود على الموقع خلاص.',
       seeall: 'شوف كل التطبيقات', count1: 'تطبيق', countN: 'تطبيقات',
       tagline: 'تطبيقات صغيرة وخاصة على موبايلك. من غير حساب ومن غير إعلانات.',
-      footer: 'M97 · تطبيقات لأندرويد', title: 'M97 project - متصفح M Browser 97 لأندرويد'
+      footer: 'M97 · تطبيقات لأندرويد', title: 'M97 project - تطبيقات لأندرويد'
     }
   };
 
